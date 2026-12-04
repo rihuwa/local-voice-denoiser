@@ -66,6 +66,8 @@ python denoise_deep.py input.wav --mix 0.9
   frequencies.
 - Output is always 48 kHz mono 16-bit WAV.
 - Listen to the result before relying on it. Results depend on the recording.
+- - Tested on Windows with Python 3.10, torch 2.6.0, torchaudio 2.6.0 and
+  deepfilternet 0.5.6.
 
 ## Credits and license
 
